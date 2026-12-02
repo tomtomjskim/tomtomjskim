@@ -16,12 +16,6 @@
 | [제조 MES 요구사항 모델링](https://tomtomjskim.github.io/cases/mes-requirement-modeling/) | 현장 요청을 입력·조회·상태·통계·권한·DB 규칙으로 정리한 사례 |
 | [실무형 AI 자동화](https://tomtomjskim.github.io/cases/practical-ai-automation/) | 로컬 LLM 번역 초안, PHP·JSON 변환 프로그램과 사람 검수를 분리한 실제 사용 사례 |
 
-## 개인 프로젝트
-
-| 사례 | 내용 |
-|---|---|
-| [아이디어 발굴·검토·기획 자동화](https://tomtomjskim.github.io/cases/idea-workflow-automation/) | LLM 생성은 자동화됐지만 사람 검토가 병목이었던 경험과, 검증 중심으로 흐름을 바꾼 과정 |
-
 ## 공개 개발 자료
 
 - [claude-code-guide](https://github.com/tomtomjskim/claude-code-guide) — Skill·Hook·Agent 규칙과 인수인계·실패 복구 방식을 정리한 가이드와 템플릿
